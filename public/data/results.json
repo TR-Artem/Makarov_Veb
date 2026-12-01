@@ -1,6 +1,67 @@
 {
   "history": [
     {
+      "time": "2026-12-01T09:48:51.403Z",
+      "checks": [
+        {
+          "id": "monitoring",
+          "ok": true,
+          "status": 200,
+          "ms": 252,
+          "error": ""
+        },
+        {
+          "id": "digest",
+          "ok": true,
+          "status": 200,
+          "ms": 193,
+          "error": ""
+        },
+        {
+          "id": "dotnet-test",
+          "ok": false,
+          "status": 404,
+          "ms": 85,
+          "error": ""
+        },
+        {
+          "id": "node-test",
+          "ok": true,
+          "status": 200,
+          "ms": 134,
+          "error": ""
+        },
+        {
+          "id": "sonesta",
+          "ok": true,
+          "status": 200,
+          "ms": 119,
+          "error": ""
+        },
+        {
+          "id": "git",
+          "ok": true,
+          "status": 200,
+          "ms": 126,
+          "error": ""
+        },
+        {
+          "id": "mongodb",
+          "ok": true,
+          "status": 200,
+          "ms": 115,
+          "error": ""
+        },
+        {
+          "id": "staryy",
+          "ok": false,
+          "status": 404,
+          "ms": 86,
+          "error": ""
+        }
+      ]
+    },
+    {
       "time": "2026-11-30T02:34:38.102Z",
       "checks": [
         {
